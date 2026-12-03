@@ -4,6 +4,8 @@ A Firefox extension that turns the **GitLab** or **GitHub** issue, merge request
 
 Works on gitlab.com, github.com, **self-managed / on-prem GitLab** and **GitHub Enterprise** on any domain, with no setup and no tokens.
 
+https://addons.mozilla.org/en-US/firefox/addon/git-to-md/
+
 ```markdown
 # Login fails on Safari
 
